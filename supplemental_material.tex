@@ -1,0 +1,162 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,longtable,array,hyperref,microtype}
+\newcommand{\ii}{\mathrm{i}}
+\begin{document}
+\begin{center}
+{\Large Supplemental Material for ``Operator-centric Clifford algebra for variational eigensolvers and finite-shot adaptive selection''}\\[0.5em]
+Ginanjar Utama and Hermawan Kresno Dipojono
+\end{center}
+
+\section*{S1. Verification matrix}
+The released test suite checks the following independent invariants before generating manuscript results.
+\begin{longtable}{p{0.25\textwidth}p{0.67\textwidth}}
+\toprule
+Layer & Checks \\
+\midrule
+Algebra kernel & Pauli multiplication, associativity fuzz tests, $(AB)^\dagger=B^\dagger A^\dagger$, trace and Hilbert--Schmidt inner product against dense matrices.\\
+Clifford bridge & Jordan--Wigner anticommutation across qubits, inverse blade decoding, phase-normalized blade Hermiticity, and distinction between bivector Spin generators and higher-grade Pauli rotations.\\
+Fermionic layer & Canonical anticommutation relations, nilpotency, and $c_j^\dagger c_j=(1-Z_j)/2$.\\
+States and channels & Density-matrix positivity, purity, Bell/CHSH identities, partial trace, partial transpose, Kraus completeness, and channel fixed points.\\
+HVA & Analytic adjoint gradients against finite differences and the sum of physical-gate parameter shifts; failure of the naive shared-parameter two-shift rule is detected explicitly.\\
+ADAPT & Hermiticity of $G_P=-\ii[H,P]/2$, word-sum equality with the exact gradient, real-sector selection rule, exact final-state purity, and $E\geq E_0$.\\
+Statistics & Incremental sampling equals one combined binomial batch, estimator mean and variance calibration, fixed shot ceiling, deterministic seed replay, and racing shot reduction.\\
+\bottomrule
+\end{longtable}
+
+\section*{S2. Depth-three HVA parameters}
+The main-text HVA results use depth continuation from $p=1$ to $p=3$.  Parameters are ordered $(\gamma_1,\beta_1,\gamma_2,\beta_2,\gamma_3,\beta_3)$.
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{c c c c c c c}
+\toprule
+$n$ & $\gamma_1$ & $\beta_1$ & $\gamma_2$ & $\beta_2$ & $\gamma_3$ & $\beta_3$\\
+\midrule
+
+4 & 0.411965876 & 1.413639501 & 0.893274926 & 1.211760454 & 0.848661266 & 0.513080679 \\
+5 & 0.394638410 & 1.403131027 & 0.857848069 & 1.200648231 & 0.825190366 & 0.516382488 \\
+6 & 0.389213004 & 1.399760380 & 0.844723474 & 1.198242677 & 0.816721402 & 0.519880428 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{S3. Exact ADAPT sequences}
+The following tables report the exact selections used in the main text.  Angles are in radians.  Very small terminal angles are retained because the stopping rule acts on the next pool gradient, not by post hoc parameter pruning.
+
+\subsection*{$n=4$, compact $\mathcal{A}_{\mathrm{ZYZ}}$}
+\begin{longtable}{r l r}
+\toprule
+Step & Generator & Optimized angle\\
+\midrule
+\endhead
+
+1 & \texttt{Y0Z1} & -7.8752347878e-01 \\
+2 & \texttt{Z1Y2} & -5.1526042684e-01 \\
+3 & \texttt{Z2Y3} & -7.1662466554e-01 \\
+4 & \texttt{Y2Z3} & 2.2383263726e-01 \\
+5 & \texttt{Z0Y1} & 3.1545423372e-01 \\
+6 & \texttt{Y1Z2} & -9.2134787671e-02 \\
+\bottomrule
+\end{longtable}
+
+\subsection*{$n=5$, local-three $\mathcal{A}_{\mathrm{local3}}$}
+\begin{longtable}{r l r}
+\toprule
+Step & Generator & Optimized angle\\
+\midrule
+\endhead
+
+1 & \texttt{YZ[0:2]} & -7.5795757966e-01 \\
+2 & \texttt{ZY[1:3]} & -7.9560772401e-01 \\
+3 & \texttt{ZY[2:4]} & -9.5207833408e-01 \\
+4 & \texttt{ZY[3:5]} & -4.2745537986e-01 \\
+5 & \texttt{YXZ[0:3]} & 2.1498615419e-02 \\
+6 & \texttt{YZX[2:5]} & 5.3604800328e-01 \\
+7 & \texttt{XZY[2:5]} & -1.9799328282e-01 \\
+8 & \texttt{ZXY[1:4]} & 2.6675725886e-01 \\
+9 & \texttt{ZXY[0:3]} & 3.0066183949e-02 \\
+10 & \texttt{ZXY[2:5]} & -9.6198797715e-03 \\
+11 & \texttt{ZY[0:2]} & 2.6523642835e-01 \\
+12 & \texttt{YZX[0:3]} & 4.5480416144e-08 \\
+13 & \texttt{YXZ[2:5]} & -2.3526037628e-07 \\
+14 & \texttt{XZY[1:4]} & -5.3773517271e-08 \\
+15 & \texttt{YXZ[1:4]} & 1.0606885331e-07 \\
+16 & \texttt{XYZ[0:3]} & 3.7200490912e-08 \\
+17 & \texttt{XYZ[2:5]} & -2.2508359193e-08 \\
+\bottomrule
+\end{longtable}
+
+\subsection*{$n=6$, local-three $\mathcal{A}_{\mathrm{local3}}$}
+\begin{longtable}{r l r}
+\toprule
+Step & Generator & Optimized angle\\
+\midrule
+\endhead
+
+1 & \texttt{YZ[0:2]} & -5.9381781767e-01 \\
+2 & \texttt{ZY[1:3]} & -4.5158624676e-01 \\
+3 & \texttt{ZY[2:4]} & -5.7595630997e-01 \\
+4 & \texttt{ZY[3:5]} & -5.3987734575e-01 \\
+5 & \texttt{ZY[4:6]} & -6.0420688685e-01 \\
+6 & \texttt{YXZ[0:3]} & -3.0045396060e-01 \\
+7 & \texttt{ZXY[3:6]} & -3.5783228215e-01 \\
+8 & \texttt{XZY[1:4]} & -2.2991511571e-06 \\
+9 & \texttt{YZX[2:5]} & -1.4102070170e-08 \\
+10 & \texttt{YZ[3:5]} & 1.1790384432e-01 \\
+11 & \texttt{YXZ[1:4]} & -1.2120425611e-01 \\
+12 & \texttt{ZXY[0:3]} & 1.8448864773e-01 \\
+13 & \texttt{ZXY[1:4]} & 3.1688862932e-03 \\
+14 & \texttt{YXZ[3:6]} & 2.6001232788e-01 \\
+15 & \texttt{YZ[2:4]} & 9.4207441269e-02 \\
+16 & \texttt{YXZ[2:5]} & 1.0239248644e-01 \\
+17 & \texttt{XYZ[1:4]} & 5.5738049604e-06 \\
+18 & \texttt{YZX[0:3]} & -1.6313960480e-06 \\
+19 & \texttt{ZXY[2:5]} & -2.0143451972e-01 \\
+20 & \texttt{XZY[0:3]} & -3.6017973541e-07 \\
+\bottomrule
+\end{longtable}
+
+\section*{S4. Finite-shot distribution summaries}
+All configurations use 100 independent seeds.  The interquartile range (IQR) is reported in addition to the median shown in the main text.
+\begin{longtable}{l r r r r r}
+\toprule
+Experiment & Base & Ceiling & Median $\epsilon_E$ & IQR $\epsilon_E$ & IQR shots\\
+\midrule
+\endhead
+
+racing ceiling 512 & 64 & 512 & 5.157e-03 & [2.822e-03,8.849e-03] & [50,480,64,352] \\
+racing ceiling 2048 & 64 & 2048 & 2.822e-03 & [5.146e-05,2.822e-03] & [220,752,271,952] \\
+racing ceiling 8192 & 64 & 8192 & 5.146e-05 & [5.146e-05,3.111e-04] & [987,216,1,052,224] \\
+fixed & 128 & 4096 & 2.221e-02 & [5.157e-03,2.221e-02] & [18,560,18,816] \\
+racing & 128 & 4096 & 3.111e-04 & [5.146e-05,3.111e-04] & [517,856,534,528] \\
+uniform & 128 & 4096 & 3.111e-04 & [5.146e-05,3.111e-04] & [743,424,815,104] \\
+\bottomrule
+\end{longtable}
+The observed mean fractions of selections within $95\%$ of the exact best gradient and the mean fractions accepted with unresolved top-two rank are:
+\begin{longtable}{l r r}
+\toprule
+Configuration & Near-optimal fraction & Ambiguous fraction\\
+\midrule
+
+racing/$N_{\max}=512$ & 0.948 & 0.997 \\
+racing/$N_{\max}=2048$ & 0.985 & 0.957 \\
+racing/$N_{\max}=8192$ & 0.975 & 0.794 \\
+fixed & 0.902 & 0.997 \\
+racing & 0.974 & 0.904 \\
+uniform & 0.979 & 0.880 \\
+\bottomrule
+\end{longtable}
+
+\section*{S5. Seed and measurement protocol}
+For the strategy comparison, seed index $s=0,\ldots,99$ is mapped to
+\[
+10^6+10^4 q+s,
+\]
+where $q=0,1,2$ denotes fixed, uniform, and racing.  For the ceiling sweep,
+\[
+2\times10^6+10^4 q+s,
+\]
+where $q=0,1,2$ denotes ceilings $512,2048,8192$.  Each measured Pauli word is sampled independently from its exact binomial distribution.  Cumulative escalation adds only the samples needed to reach the next target budget; previously observed outcomes are never discarded.  Raw counts, selected sequences, energies, fidelities, purities, shot totals, and stopping reasons are included in \texttt{paper\_results/shot\_raw.json}.
+
+\end{document}
