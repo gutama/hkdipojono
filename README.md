@@ -78,4 +78,8 @@ The script compiles the RevTeX manuscript and supplemental material. It uses `bi
 
 ## Submission notes
 
-The code and data are ready for a tagged repository release. Before submission, update the Code and Data Availability paragraph with the immutable tag or archive DOI, and verify funding, affiliation, and ORCID metadata.
+The validated code and data are maintained in the private repository
+[`gutama/hkdipojono`](https://github.com/gutama/hkdipojono) during peer review.
+Before publication, create an immutable public tag, archive that release with a
+DOI, replace the provisional Code and Data Availability wording with the final
+tag and DOI, and verify funding, affiliation, and ORCID metadata.

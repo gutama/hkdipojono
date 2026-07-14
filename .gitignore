@@ -18,9 +18,13 @@ Thumbs.db
 # LaTeX intermediate files (committed PDFs and .bbl are intentional)
 *.aux
 *.blg
+*Notes.bib
 *.fdb_latexmk
 *.fls
 *.log
 *.out
+*.run.xml
 *.synctex.gz
 *.toc
+
+tmp/
