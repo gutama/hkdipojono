@@ -13,12 +13,14 @@
 - Fixed-shot, uniform cumulative, and racing finite-shot baselines at a common ceiling.
 - Independent ceiling sweep, 100 seeds per configuration, Wilson confidence intervals, and raw per-seed records.
 - PRA-format main manuscript, supplemental material, figures, and restartable reproduction scripts.
+- Public code and data availability statement linked to the repository.
+- Reproducible arXiv source-package builder and clean-extraction compile check.
 
 ## Confirm before uploading to APS
 
 1. Confirm final author affiliation wording, ORCID identifiers, funding statement, and any acknowledgments.
-2. Push the revised package to a dedicated Git tag and archive it, preferably with a DOI; replace the provisional code-availability sentence.
-3. Run `run_validation.sh` and `build_paper.sh` in a clean environment or continuous-integration job tied to that tag.
+2. Create a versioned Git tag for the submitted source state; optionally archive that release with a DOI.
+3. Run `run_validation.sh`, `build_paper.sh`, and `make_arxiv_package.sh` in a clean environment or continuous-integration job tied to that tag.
 4. Verify every bibliography entry against Crossref, the publisher page, or arXiv metadata during final proofing.
 5. Upload the main PDF, Supplemental Material PDF, source archive, bibliography, and figure files through the APS submission system.
 6. Keep the scope claims unchanged unless additional hardware noise, optimizer shot noise, or larger-system evidence is added.
