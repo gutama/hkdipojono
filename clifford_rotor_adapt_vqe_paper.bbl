@@ -6,7 +6,7 @@
 %Control: page (0) single
 %Control: year (1) truncated
 %Control: production of eprint (0) enabled
-\begin{thebibliography}{23}%
+\begin{thebibliography}{28}%
 \makeatletter
 \providecommand \@ifxundefined [1]{%
  \@ifx{#1\undefined}
@@ -176,6 +176,15 @@
   {arXiv preprint arXiv:2507.16879}\ } (\bibinfo {year} {2025})},\ \Eprint
   {https://arxiv.org/abs/2507.16879} {arXiv:2507.16879 [quant-ph]} \BibitemShut
   {NoStop}%
+\bibitem [{\citenamefont {Huang}\ and\ \citenamefont
+  {Izmaylov}(2025)}]{huang2025bestarm}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Huang}}\ and\ \bibinfo {author} {\bibfnamefont {A.~F.}\ \bibnamefont
+  {Izmaylov}},\ }\href@noop {} {\bibfield  {journal} {\bibinfo  {journal}
+  {arXiv preprint arXiv:2509.14917}\ } (\bibinfo {year} {2025})},\ \Eprint
+  {https://arxiv.org/abs/2509.14917} {arXiv:2509.14917 [quant-ph]} \BibitemShut
+  {NoStop}%
 \bibitem [{\citenamefont {Scriva}\ \emph {et~al.}(2024)\citenamefont {Scriva},
   \citenamefont {Astrakhantsev}, \citenamefont {Pilati},\ and\ \citenamefont
   {Mazzola}}]{scriva2024challenges}%
@@ -236,6 +245,40 @@
   computation: From specific spinor realizations to general operator
   representations}} (\bibinfo {year} {2025}),\ \bibinfo {note}
   {preprint}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {M{\"u}ller}\ \emph {et~al.}(2026)\citenamefont
+  {M{\"u}ller}, \citenamefont {B{\"a}rligea}, \citenamefont {Knapp},\ and\
+  \citenamefont {Kottmann}}]{muller2026pauliengine}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {L.}~\bibnamefont
+  {M{\"u}ller}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {B{\"a}rligea}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Knapp}},\ and\ \bibinfo {author} {\bibfnamefont {J.~S.}\ \bibnamefont
+  {Kottmann}},\ }in\ \href {https://doi.org/10.18420/se2026-ws_20} {\emph
+  {\bibinfo {booktitle} {Software Engineering 2026 Workshops}}}\ (\bibinfo
+  {year} {2026})\ \Eprint {https://arxiv.org/abs/2601.02233} {arXiv:2601.02233
+  [quant-ph]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Kr{\"o}tz}\ and\ \citenamefont
+  {Kranzlm{\"u}ller}(2026)}]{krotz2026paulib}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {F.}~\bibnamefont
+  {Kr{\"o}tz}}\ and\ \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
+  {Kranzlm{\"u}ller}},\ }\href@noop {} {\bibfield  {journal} {\bibinfo
+  {journal} {arXiv preprint arXiv:2605.25974}\ } (\bibinfo {year} {2026})},\
+  \Eprint {https://arxiv.org/abs/2605.25974} {arXiv:2605.25974 [quant-ph]}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Li}\ \emph {et~al.}(2026)\citenamefont {Li},
+  \citenamefont {Sun}, \citenamefont {Fan}, \citenamefont {Liu}, \citenamefont
+  {Li},\ and\ \citenamefont {Yang}}]{li2026pauliframework}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {X.}~\bibnamefont
+  {Li}}, \bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont {Sun}}, \bibinfo
+  {author} {\bibfnamefont {Y.}~\bibnamefont {Fan}}, \bibinfo {author}
+  {\bibfnamefont {J.}~\bibnamefont {Liu}}, \bibinfo {author} {\bibfnamefont
+  {Z.}~\bibnamefont {Li}},\ and\ \bibinfo {author} {\bibfnamefont
+  {J.}~\bibnamefont {Yang}},\ }\href@noop {} {\bibfield  {journal} {\bibinfo
+  {journal} {arXiv preprint arXiv:2606.28952}\ } (\bibinfo {year} {2026})},\
+  \Eprint {https://arxiv.org/abs/2606.28952} {arXiv:2606.28952 [quant-ph]}
+  \BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Pfeuty}(1970)}]{pfeuty1970ising}%
   \BibitemOpen
   \bibfield  {author} {\bibinfo {author} {\bibfnamefont {P.}~\bibnamefont
@@ -275,6 +318,18 @@
   {\bibfield  {journal} {\bibinfo  {journal} {Journal of Physics: Conference
   Series}\ }\textbf {\bibinfo {volume} {1071}},\ \bibinfo {pages} {012022}
   (\bibinfo {year} {2018})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Mukherjee}\ \emph {et~al.}(2023)\citenamefont
+  {Mukherjee}, \citenamefont {Berthusen}, \citenamefont {Getelina},
+  \citenamefont {Orth},\ and\ \citenamefont {Yao}}]{mukherjee2023impurity}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Mukherjee}}, \bibinfo {author} {\bibfnamefont {N.~F.}\ \bibnamefont
+  {Berthusen}}, \bibinfo {author} {\bibfnamefont {J.~C.}\ \bibnamefont
+  {Getelina}}, \bibinfo {author} {\bibfnamefont {P.~P.}\ \bibnamefont {Orth}},\
+  and\ \bibinfo {author} {\bibfnamefont {Y.-X.}\ \bibnamefont {Yao}},\ }\href
+  {https://doi.org/10.1038/s42005-022-01089-6} {\bibfield  {journal} {\bibinfo
+  {journal} {Communications Physics}\ }\textbf {\bibinfo {volume} {6}},\
+  \bibinfo {pages} {4} (\bibinfo {year} {2023})}\BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Wilson}(1927)}]{wilson1927probable}%
   \BibitemOpen
   \bibfield  {author} {\bibinfo {author} {\bibfnamefont {E.~B.}\ \bibnamefont

@@ -24,7 +24,7 @@ arXiv assembles multiple TeX outputs in alphanumeric order. Both sources set
 - **Title:** Operator-centric Clifford algebra for variational eigensolvers
   and finite-shot adaptive selection
 - **Authors:** Ginanjar Utama; Hermawan Kresno Dipojono
-- **Comments:** 8 pages plus 3 pages Supplemental Material; 6 figures
+- **Comments:** 9 pages plus 3 pages Supplemental Material; 6 figures
 - **Report number:** leave blank unless an institutional report number exists
 - **Journal reference:** leave blank until a journal publication exists
 - **DOI:** leave blank until a journal or archival DOI exists
@@ -37,8 +37,9 @@ $\mathrm{Cl}(2n,\mathbb{C}) \cong M(2^n,\mathbb{C})$. Density operators,
 gates, observables, channels, fermionic modes, and adaptive-selection
 observables are represented in one Pauli-word algebra, with the Jordan--Wigner
 map providing the exact bridge to anticommuting Clifford generators. We
-distinguish general Pauli-word rotations from Spin-group rotors and derive an
-exact transpose-parity rule: for real Hamiltonians and real states, every
+distinguish general Pauli-word rotations from Spin-group rotors and formulate
+the familiar odd-$Y$ restriction for real-state adaptive ansatzes as an exact
+transpose-parity statement: for real Hamiltonians and real states, every
 candidate Pauli word containing an even number of $Y$ factors has zero ADAPT
 gradient, while odd-$Y$ rotations preserve the real sector. For the critical
 open transverse-field Ising chain, a depth-three Hamiltonian variational
@@ -50,8 +51,9 @@ $1.3\times10^{-12}$ for $n\leq6$. In 100-seed finite-shot tests at $n=4$,
 fixed-shot selection succeeds in $0/100$ runs, whereas uniform escalation and
 confidence-bound racing each succeed in $84/100$ runs; racing lowers median
 shots by $34\%$. We claim no asymptotic speedup over matrix methods. The
-contribution is a corrected algebraic formulation, an exact pool-pruning rule,
-and a reproducible study of measurement-limited adaptive selection.
+contribution is a corrected algebraic formulation, a density-operator
+derivation and implementation of the real-sector pool filter, and a
+reproducible study of measurement-limited adaptive selection.
 
 ## Final checks in the arXiv interface
 
