@@ -33,6 +33,8 @@ asymptotic speedup over matrix methods.
 - `ga_qc_operator_improved.py` — sparse Pauli-word/Clifford algebra kernel.
 - `msta_bridge.py` — exact dictionary from the kernel to the real
   multiparticle spacetime algebra `Cl(n, 3n)`.
+- `msta_dirac.py` — relativistic eigenproblems in that algebra: the free
+  Dirac particle as a two-qubit Pauli operator.
 - `vqe_tfim_rotor_better.py` — HVA VQE and analytic shared-parameter
   gradients.
 - `adapt_vqe_noisy_better_v2.py` — exact and finite-shot ADAPT selection.
@@ -153,3 +155,55 @@ multiplication carries only `2^{n+1}` real parameters against `4^n` for
 `U(2^n)`, so a gate is a versor *pair*, not a single multivector. The
 "one algebra element per object" uniformity that `Cl(2n, C)` gives to channels
 and Kraus sets is therefore not inherited.
+
+## Relativistic eigenproblems
+
+`msta_dirac.py` uses the same algebra with its full spacetime content rather
+than only the relative (Pauli) subalgebra. The correlated ideal built from the
+*complete* even subalgebra of each `Cl(1,3)` copy carries `4^n` complex
+dimensions — n Dirac spinors — so **one Dirac particle costs two qubits**, the
+extra one being the particle/antiparticle index. In the basis fixed there the
+free Dirac Hamiltonian is exactly four Pauli words,
+
+```
+H = α·p + βm = p_x XX + p_y XY + p_z XZ + m ZI
+```
+
+so a relativistic mode drops straight into the `Cl(2n, C)` kernel.
+
+MSTA does not produce a new spectrum: a free Dirac particle has eigenvalues
+`±√(m² + p²)` in any formalism. What changes is *what the eigenvector is*:
+
+| quantity | geometric content |
+|---|---|
+| eigenvalue `E = m cosh α` | `α` is the boost rapidity |
+| `\|p\| = m sinh α`, `v = tanh α = \|p\|/E` | same rotor |
+| eigenvector `ψ = L = exp(α p̂/2)` | the **boost rotor itself** |
+| twofold degeneracy | right multiplication `L → LR` by a spatial rotor, i.e. spin |
+| the `−E` eigenvector `ψ = L̃σ₃` | the **reversed** boost |
+
+Solving the eigenproblem and finding the Lorentz transformation that carries
+the particle's rest frame to its momentum are the same computation.
+
+```bash
+python msta_dirac.py
+```
+
+The suite verifies bivector classification and `R R̃ = 1`, the ideal
+dimensions, the Dirac algebra and the standard Dirac representation, the STA
+momentum-space equation `pψ = mψγ₀`, the spectrum and all three eigenvector
+families above, the current `J = ψγ₀ψ̃ = p/m` with `J² = 1`, the
+Pauli–Lubanski orthogonality `s·J = 0`, and the two-particle spectrum
+`±E₁ ± E₂` on four qubits.
+
+Two results are worth singling out. The non-relativistic qubit ideal of
+`msta_bridge` is **not closed under boosts** — boosting a spin state mixes in
+an antiparticle component of exactly `sinh(α/2)` — while the Dirac ideal is
+closed under independent Lorentz rotors on every particle. And the negative-
+energy eigenvector has a *future*-pointing current with reversed momentum,
+because a rotor sandwich cannot reverse time orientation; the
+Feynman–Stückelberg reading falls out of the algebra rather than being imposed.
+
+The two-particle result is kinematic. A genuinely interacting relativistic
+two-body equation with one common time is a hard open problem, and nothing
+here addresses it.
