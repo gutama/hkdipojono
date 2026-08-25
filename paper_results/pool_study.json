@@ -1,0 +1,2118 @@
+[
+ {
+  "model": "tfim",
+  "n": 4,
+  "orientation": "hadamard",
+  "max_grade": 2,
+  "verdict": "grade 2: bivector pool predicted COMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "1": 1,
+    "3": 1,
+    "4": 3,
+    "5": 1,
+    "7": 1
+   },
+   "hadamard": {
+    "2": 7
+   },
+   "xy": {
+    "1": 1,
+    "3": 1,
+    "4": 3,
+    "5": 1,
+    "7": 1
+   },
+   "yz": {
+    "1": 1,
+    "2": 3,
+    "3": 1,
+    "5": 1,
+    "7": 1
+   }
+  },
+  "pool": "compact",
+  "pool_size": 12,
+  "ops": 6,
+  "reference_gradient_max": 1.0,
+  "rel_error": 3.7328062903903534e-16,
+  "fidelity": 1.0000000000000004,
+  "energy": -4.758770483143634,
+  "E0": -4.7587704831436355,
+  "stopped": "gradient below eps",
+  "labels": [
+   "Z2Y3",
+   "Y1Z2",
+   "Y0Z1",
+   "Z0Y1",
+   "Y2Z3",
+   "Z1Y2"
+  ]
+ },
+ {
+  "model": "tfim",
+  "n": 4,
+  "orientation": "hadamard",
+  "max_grade": 2,
+  "verdict": "grade 2: bivector pool predicted COMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "1": 1,
+    "3": 1,
+    "4": 3,
+    "5": 1,
+    "7": 1
+   },
+   "hadamard": {
+    "2": 7
+   },
+   "xy": {
+    "1": 1,
+    "3": 1,
+    "4": 3,
+    "5": 1,
+    "7": 1
+   },
+   "yz": {
+    "1": 1,
+    "2": 3,
+    "3": 1,
+    "5": 1,
+    "7": 1
+   }
+  },
+  "pool": "local3",
+  "pool_size": 42,
+  "ops": 6,
+  "reference_gradient_max": 1.0,
+  "rel_error": 3.7328062903903534e-16,
+  "fidelity": 1.0000000000000002,
+  "energy": -4.758770483143634,
+  "E0": -4.7587704831436355,
+  "stopped": "gradient below eps",
+  "labels": [
+   "ZYX[1:4]",
+   "XYZ[1:4]",
+   "YZ[0:2]",
+   "YXZ[0:3]",
+   "ZXY[1:4]",
+   "YXZ[1:4]"
+  ]
+ },
+ {
+  "model": "tfim",
+  "n": 4,
+  "orientation": "hadamard",
+  "max_grade": 2,
+  "verdict": "grade 2: bivector pool predicted COMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "1": 1,
+    "3": 1,
+    "4": 3,
+    "5": 1,
+    "7": 1
+   },
+   "hadamard": {
+    "2": 7
+   },
+   "xy": {
+    "1": 1,
+    "3": 1,
+    "4": 3,
+    "5": 1,
+    "7": 1
+   },
+   "yz": {
+    "1": 1,
+    "2": 3,
+    "3": 1,
+    "5": 1,
+    "7": 1
+   }
+  },
+  "pool": "bivector[hadamard]",
+  "pool_size": 12,
+  "ops": 6,
+  "reference_gradient_max": 1.0,
+  "rel_error": 3.7328062903903534e-16,
+  "fidelity": 1.0000000000000004,
+  "energy": -4.758770483143634,
+  "E0": -4.7587704831436355,
+  "stopped": "gradient below eps",
+  "labels": [
+   "IIYZ",
+   "IYZI",
+   "YZII",
+   "YXZI",
+   "IZXY",
+   "ZXXY"
+  ]
+ },
+ {
+  "model": "tfim",
+  "n": 5,
+  "orientation": "hadamard",
+  "max_grade": 2,
+  "verdict": "grade 2: bivector pool predicted COMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "1": 1,
+    "3": 1,
+    "4": 4,
+    "5": 1,
+    "7": 1,
+    "9": 1
+   },
+   "hadamard": {
+    "2": 9
+   },
+   "xy": {
+    "1": 1,
+    "3": 1,
+    "4": 4,
+    "5": 1,
+    "7": 1,
+    "9": 1
+   },
+   "yz": {
+    "1": 1,
+    "2": 4,
+    "3": 1,
+    "5": 1,
+    "7": 1,
+    "9": 1
+   }
+  },
+  "pool": "compact",
+  "pool_size": 16,
+  "ops": 8,
+  "reference_gradient_max": 1.0,
+  "rel_error": 7.61311915410069e-05,
+  "fidelity": 0.9999055206166736,
+  "energy": -6.026215365445667,
+  "E0": -6.026674183332274,
+  "stopped": "gradient below eps",
+  "labels": [
+   "Z3Y4",
+   "Y2Z3",
+   "Y1Z2",
+   "Y0Z1",
+   "Z1Y2",
+   "Y3Z4",
+   "Z0Y1",
+   "Z2Y3"
+  ]
+ },
+ {
+  "model": "tfim",
+  "n": 5,
+  "orientation": "hadamard",
+  "max_grade": 2,
+  "verdict": "grade 2: bivector pool predicted COMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "1": 1,
+    "3": 1,
+    "4": 4,
+    "5": 1,
+    "7": 1,
+    "9": 1
+   },
+   "hadamard": {
+    "2": 9
+   },
+   "xy": {
+    "1": 1,
+    "3": 1,
+    "4": 4,
+    "5": 1,
+    "7": 1,
+    "9": 1
+   },
+   "yz": {
+    "1": 1,
+    "2": 4,
+    "3": 1,
+    "5": 1,
+    "7": 1,
+    "9": 1
+   }
+  },
+  "pool": "local3",
+  "pool_size": 60,
+  "ops": 20,
+  "reference_gradient_max": 1.0,
+  "rel_error": 7.235665070713328e-08,
+  "fidelity": 0.999999949453688,
+  "energy": -6.026673747262315,
+  "E0": -6.026674183332274,
+  "stopped": "max_ops",
+  "labels": [
+   "ZYX[2:5]",
+   "XYZ[2:5]",
+   "XYZ[0:3]",
+   "YZ[0:2]",
+   "YXZ[0:3]",
+   "YZX[2:5]",
+   "XZY[2:5]",
+   "ZXY[1:4]",
+   "ZXY[0:3]",
+   "ZXY[2:5]",
+   "ZYX[0:3]",
+   "ZY[0:2]",
+   "ZYX[1:4]",
+   "YZX[1:4]",
+   "XZY[1:4]",
+   "XYZ[1:4]",
+   "XZY[0:3]",
+   "YXZ[2:5]",
+   "YZX[0:3]",
+   "YXZ[1:4]"
+  ]
+ },
+ {
+  "model": "tfim",
+  "n": 5,
+  "orientation": "hadamard",
+  "max_grade": 2,
+  "verdict": "grade 2: bivector pool predicted COMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "1": 1,
+    "3": 1,
+    "4": 4,
+    "5": 1,
+    "7": 1,
+    "9": 1
+   },
+   "hadamard": {
+    "2": 9
+   },
+   "xy": {
+    "1": 1,
+    "3": 1,
+    "4": 4,
+    "5": 1,
+    "7": 1,
+    "9": 1
+   },
+   "yz": {
+    "1": 1,
+    "2": 4,
+    "3": 1,
+    "5": 1,
+    "7": 1,
+    "9": 1
+   }
+  },
+  "pool": "bivector[hadamard]",
+  "pool_size": 20,
+  "ops": 10,
+  "reference_gradient_max": 1.0,
+  "rel_error": 4.4212366191448875e-16,
+  "fidelity": 1.000000000000001,
+  "energy": -6.026674183332271,
+  "E0": -6.026674183332274,
+  "stopped": "gradient below eps",
+  "labels": [
+   "IIIYZ",
+   "IIYZI",
+   "IYZII",
+   "YZIII",
+   "IIZXY",
+   "YXZII",
+   "IZXYI",
+   "IZXXY",
+   "YXXZI",
+   "YXXXZ"
+  ]
+ },
+ {
+  "model": "tfim",
+  "n": 6,
+  "orientation": "hadamard",
+  "max_grade": 2,
+  "verdict": "grade 2: bivector pool predicted COMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "1": 1,
+    "3": 1,
+    "4": 5,
+    "5": 1,
+    "7": 1,
+    "9": 1,
+    "11": 1
+   },
+   "hadamard": {
+    "2": 11
+   },
+   "xy": {
+    "1": 1,
+    "3": 1,
+    "4": 5,
+    "5": 1,
+    "7": 1,
+    "9": 1,
+    "11": 1
+   },
+   "yz": {
+    "1": 1,
+    "2": 5,
+    "3": 1,
+    "5": 1,
+    "7": 1,
+    "9": 1,
+    "11": 1
+   }
+  },
+  "pool": "compact",
+  "pool_size": 20,
+  "ops": 10,
+  "reference_gradient_max": 1.0,
+  "rel_error": 0.000640893806168404,
+  "fidelity": 0.9985434055137734,
+  "energy": -7.291553702064794,
+  "E0": -7.296229810558763,
+  "stopped": "gradient below eps",
+  "labels": [
+   "Z4Y5",
+   "Y3Z4",
+   "Y2Z3",
+   "Y1Z2",
+   "Y0Z1",
+   "Z1Y2",
+   "Z0Y1",
+   "Z2Y3",
+   "Y4Z5",
+   "Z3Y4"
+  ]
+ },
+ {
+  "model": "tfim",
+  "n": 6,
+  "orientation": "hadamard",
+  "max_grade": 2,
+  "verdict": "grade 2: bivector pool predicted COMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "1": 1,
+    "3": 1,
+    "4": 5,
+    "5": 1,
+    "7": 1,
+    "9": 1,
+    "11": 1
+   },
+   "hadamard": {
+    "2": 11
+   },
+   "xy": {
+    "1": 1,
+    "3": 1,
+    "4": 5,
+    "5": 1,
+    "7": 1,
+    "9": 1,
+    "11": 1
+   },
+   "yz": {
+    "1": 1,
+    "2": 5,
+    "3": 1,
+    "5": 1,
+    "7": 1,
+    "9": 1,
+    "11": 1
+   }
+  },
+  "pool": "local3",
+  "pool_size": 78,
+  "ops": 20,
+  "reference_gradient_max": 1.0,
+  "rel_error": 5.163425230305183e-08,
+  "fidelity": 0.9999999402634323,
+  "energy": -7.296229433823392,
+  "E0": -7.296229810558763,
+  "stopped": "max_ops",
+  "labels": [
+   "ZYX[3:6]",
+   "XYZ[3:6]",
+   "XYZ[1:4]",
+   "XYZ[0:3]",
+   "YZ[0:2]",
+   "YXZ[0:3]",
+   "ZXY[3:6]",
+   "XZY[1:4]",
+   "YZX[2:5]",
+   "YZ[3:5]",
+   "ZY[1:3]",
+   "YXZ[3:6]",
+   "ZXY[0:3]",
+   "ZXY[1:4]",
+   "YXZ[1:4]",
+   "YXZ[2:5]",
+   "YZX[3:6]",
+   "XZY[3:6]",
+   "YZ[2:4]",
+   "XZY[2:5]"
+  ]
+ },
+ {
+  "model": "tfim",
+  "n": 6,
+  "orientation": "hadamard",
+  "max_grade": 2,
+  "verdict": "grade 2: bivector pool predicted COMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "1": 1,
+    "3": 1,
+    "4": 5,
+    "5": 1,
+    "7": 1,
+    "9": 1,
+    "11": 1
+   },
+   "hadamard": {
+    "2": 11
+   },
+   "xy": {
+    "1": 1,
+    "3": 1,
+    "4": 5,
+    "5": 1,
+    "7": 1,
+    "9": 1,
+    "11": 1
+   },
+   "yz": {
+    "1": 1,
+    "2": 5,
+    "3": 1,
+    "5": 1,
+    "7": 1,
+    "9": 1,
+    "11": 1
+   }
+  },
+  "pool": "bivector[hadamard]",
+  "pool_size": 30,
+  "ops": 15,
+  "reference_gradient_max": 1.0,
+  "rel_error": 1.2173114646345089e-15,
+  "fidelity": 1.0000000000000002,
+  "energy": -7.296229810558754,
+  "E0": -7.296229810558763,
+  "stopped": "gradient below eps",
+  "labels": [
+   "IIIIYZ",
+   "IIIYZI",
+   "IIYZII",
+   "IYZIII",
+   "YZIIII",
+   "IIIZXY",
+   "YXZIII",
+   "IZXYII",
+   "IYXXZI",
+   "YXXXZI",
+   "IIYXZI",
+   "YXXZII",
+   "IIZXXY",
+   "IZXXXY",
+   "ZXXXXY"
+  ]
+ },
+ {
+  "model": "tfim+longitudinal",
+  "n": 4,
+  "orientation": "hadamard",
+  "max_grade": 7,
+  "verdict": "max grade 7: bivector pool predicted INCOMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "1": 1,
+    "2": 4,
+    "3": 1,
+    "4": 3,
+    "5": 1,
+    "7": 1
+   },
+   "hadamard": {
+    "1": 1,
+    "2": 7,
+    "3": 1,
+    "5": 1,
+    "7": 1
+   },
+   "xy": {
+    "1": 1,
+    "2": 4,
+    "3": 1,
+    "4": 3,
+    "5": 1,
+    "7": 1
+   },
+   "yz": {
+    "1": 2,
+    "2": 3,
+    "3": 2,
+    "5": 2,
+    "7": 2
+   }
+  },
+  "pool": "compact",
+  "pool_size": 12,
+  "ops": 12,
+  "reference_gradient_max": 0.9999999999999993,
+  "rel_error": 6.320313978800094e-05,
+  "fidelity": 0.9999352950988748,
+  "energy": -6.054383136695636,
+  "E0": -6.054765816905945,
+  "stopped": "pool exhausted",
+  "labels": [
+   "Z2Y3",
+   "Y1Z2",
+   "Y0Z1",
+   "Y3",
+   "Y2",
+   "Y1",
+   "Y0",
+   "Z1Y2Z3",
+   "Z0Y1Z2",
+   "Z1Y2",
+   "Z0Y1",
+   "Y2Z3"
+  ]
+ },
+ {
+  "model": "tfim+longitudinal",
+  "n": 4,
+  "orientation": "hadamard",
+  "max_grade": 7,
+  "verdict": "max grade 7: bivector pool predicted INCOMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "1": 1,
+    "2": 4,
+    "3": 1,
+    "4": 3,
+    "5": 1,
+    "7": 1
+   },
+   "hadamard": {
+    "1": 1,
+    "2": 7,
+    "3": 1,
+    "5": 1,
+    "7": 1
+   },
+   "xy": {
+    "1": 1,
+    "2": 4,
+    "3": 1,
+    "4": 3,
+    "5": 1,
+    "7": 1
+   },
+   "yz": {
+    "1": 2,
+    "2": 3,
+    "3": 2,
+    "5": 2,
+    "7": 2
+   }
+  },
+  "pool": "local3",
+  "pool_size": 42,
+  "ops": 16,
+  "reference_gradient_max": 0.9999999999999993,
+  "rel_error": 1.0268355748031164e-15,
+  "fidelity": 0.9999999999999984,
+  "energy": -6.054765816905939,
+  "E0": -6.054765816905945,
+  "stopped": "gradient below eps",
+  "labels": [
+   "ZYX[1:4]",
+   "XYZ[1:4]",
+   "YZ[0:2]",
+   "XYX[0:3]",
+   "ZZY[1:4]",
+   "Y[1:2]",
+   "YZ[2:4]",
+   "YXZ[0:3]",
+   "YZX[0:3]",
+   "XYX[1:4]",
+   "YXZ[1:4]",
+   "YYY[0:3]",
+   "XZY[1:4]",
+   "YZX[1:4]",
+   "YXX[1:4]",
+   "XXY[0:3]"
+  ]
+ },
+ {
+  "model": "tfim+longitudinal",
+  "n": 4,
+  "orientation": "hadamard",
+  "max_grade": 7,
+  "verdict": "max grade 7: bivector pool predicted INCOMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "1": 1,
+    "2": 4,
+    "3": 1,
+    "4": 3,
+    "5": 1,
+    "7": 1
+   },
+   "hadamard": {
+    "1": 1,
+    "2": 7,
+    "3": 1,
+    "5": 1,
+    "7": 1
+   },
+   "xy": {
+    "1": 1,
+    "2": 4,
+    "3": 1,
+    "4": 3,
+    "5": 1,
+    "7": 1
+   },
+   "yz": {
+    "1": 2,
+    "2": 3,
+    "3": 2,
+    "5": 2,
+    "7": 2
+   }
+  },
+  "pool": "bivector[hadamard]",
+  "pool_size": 12,
+  "ops": 6,
+  "reference_gradient_max": 0.9999999999999993,
+  "rel_error": 0.2140454929146349,
+  "fidelity": 0.5504405630073296,
+  "energy": -4.75877048314363,
+  "E0": -6.054765816905945,
+  "stopped": "gradient below eps",
+  "labels": [
+   "IIYZ",
+   "IYZI",
+   "YZII",
+   "YXZI",
+   "IZXY",
+   "ZXXY"
+  ]
+ },
+ {
+  "model": "tfim+longitudinal",
+  "n": 5,
+  "orientation": "hadamard",
+  "max_grade": 9,
+  "verdict": "max grade 9: bivector pool predicted INCOMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "1": 1,
+    "2": 5,
+    "3": 1,
+    "4": 4,
+    "5": 1,
+    "7": 1,
+    "9": 1
+   },
+   "hadamard": {
+    "1": 1,
+    "2": 9,
+    "3": 1,
+    "5": 1,
+    "7": 1,
+    "9": 1
+   },
+   "xy": {
+    "1": 1,
+    "2": 5,
+    "3": 1,
+    "4": 4,
+    "5": 1,
+    "7": 1,
+    "9": 1
+   },
+   "yz": {
+    "1": 2,
+    "2": 4,
+    "3": 2,
+    "5": 2,
+    "7": 2,
+    "9": 2
+   }
+  },
+  "pool": "compact",
+  "pool_size": 16,
+  "ops": 16,
+  "reference_gradient_max": 0.9999999999999992,
+  "rel_error": 3.843627526824369e-05,
+  "fidelity": 0.9999541286319588,
+  "energy": -7.756073112531965,
+  "E0": -7.7563712385519725,
+  "stopped": "pool exhausted",
+  "labels": [
+   "Z3Y4",
+   "Y2Z3",
+   "Y1Z2",
+   "Y0Z1",
+   "Y0",
+   "Y1",
+   "Y2",
+   "Y3",
+   "Y4",
+   "Z0Y1Z2",
+   "Z2Y3Z4",
+   "Z1Y2Z3",
+   "Z1Y2",
+   "Z2Y3",
+   "Y3Z4",
+   "Z0Y1"
+  ]
+ },
+ {
+  "model": "tfim+longitudinal",
+  "n": 5,
+  "orientation": "hadamard",
+  "max_grade": 9,
+  "verdict": "max grade 9: bivector pool predicted INCOMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "1": 1,
+    "2": 5,
+    "3": 1,
+    "4": 4,
+    "5": 1,
+    "7": 1,
+    "9": 1
+   },
+   "hadamard": {
+    "1": 1,
+    "2": 9,
+    "3": 1,
+    "5": 1,
+    "7": 1,
+    "9": 1
+   },
+   "xy": {
+    "1": 1,
+    "2": 5,
+    "3": 1,
+    "4": 4,
+    "5": 1,
+    "7": 1,
+    "9": 1
+   },
+   "yz": {
+    "1": 2,
+    "2": 4,
+    "3": 2,
+    "5": 2,
+    "7": 2,
+    "9": 2
+   }
+  },
+  "pool": "local3",
+  "pool_size": 60,
+  "ops": 20,
+  "reference_gradient_max": 0.9999999999999992,
+  "rel_error": 1.930333105472499e-06,
+  "fidelity": 0.9999979511691067,
+  "energy": -7.756356266171792,
+  "E0": -7.7563712385519725,
+  "stopped": "max_ops",
+  "labels": [
+   "ZYX[2:5]",
+   "XYZ[2:5]",
+   "XYZ[0:3]",
+   "YZ[0:2]",
+   "XYX[0:3]",
+   "YX[3:5]",
+   "Y[1:2]",
+   "YZ[3:5]",
+   "YXZ[0:3]",
+   "XY[2:4]",
+   "YZX[0:3]",
+   "XXY[2:5]",
+   "YXX[1:4]",
+   "ZXY[0:3]",
+   "XZY[1:4]",
+   "XZY[2:5]",
+   "ZXY[1:4]",
+   "XYZ[1:4]",
+   "ZZY[1:4]",
+   "YYY[1:4]"
+  ]
+ },
+ {
+  "model": "tfim+longitudinal",
+  "n": 5,
+  "orientation": "hadamard",
+  "max_grade": 9,
+  "verdict": "max grade 9: bivector pool predicted INCOMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "1": 1,
+    "2": 5,
+    "3": 1,
+    "4": 4,
+    "5": 1,
+    "7": 1,
+    "9": 1
+   },
+   "hadamard": {
+    "1": 1,
+    "2": 9,
+    "3": 1,
+    "5": 1,
+    "7": 1,
+    "9": 1
+   },
+   "xy": {
+    "1": 1,
+    "2": 5,
+    "3": 1,
+    "4": 4,
+    "5": 1,
+    "7": 1,
+    "9": 1
+   },
+   "yz": {
+    "1": 2,
+    "2": 4,
+    "3": 2,
+    "5": 2,
+    "7": 2,
+    "9": 2
+   }
+  },
+  "pool": "bivector[hadamard]",
+  "pool_size": 20,
+  "ops": 11,
+  "reference_gradient_max": 0.9999999999999992,
+  "rel_error": 0.22300338676706014,
+  "fidelity": 0.4878053977907846,
+  "energy": -6.026674183332266,
+  "E0": -7.7563712385519725,
+  "stopped": "gradient below eps",
+  "labels": [
+   "IIIYZ",
+   "IIYZI",
+   "IYZII",
+   "YZIII",
+   "IIZXY",
+   "YXZII",
+   "IYXZI",
+   "YXXZI",
+   "IZXXY",
+   "ZXXXY",
+   "IIZYI"
+  ]
+ },
+ {
+  "model": "tfim+longitudinal",
+  "n": 6,
+  "orientation": "hadamard",
+  "max_grade": 11,
+  "verdict": "max grade 11: bivector pool predicted INCOMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "1": 1,
+    "2": 6,
+    "3": 1,
+    "4": 5,
+    "5": 1,
+    "7": 1,
+    "9": 1,
+    "11": 1
+   },
+   "hadamard": {
+    "1": 1,
+    "2": 11,
+    "3": 1,
+    "5": 1,
+    "7": 1,
+    "9": 1,
+    "11": 1
+   },
+   "xy": {
+    "1": 1,
+    "2": 6,
+    "3": 1,
+    "4": 5,
+    "5": 1,
+    "7": 1,
+    "9": 1,
+    "11": 1
+   },
+   "yz": {
+    "1": 2,
+    "2": 5,
+    "3": 2,
+    "5": 2,
+    "7": 2,
+    "9": 2,
+    "11": 2
+   }
+  },
+  "pool": "compact",
+  "pool_size": 20,
+  "ops": 20,
+  "reference_gradient_max": 0.999999999999999,
+  "rel_error": 9.953812092759829e-06,
+  "fidelity": 0.9999856383914063,
+  "energy": -9.458458311861504,
+  "E0": -9.458552460515365,
+  "stopped": "max_ops",
+  "labels": [
+   "Z4Y5",
+   "Y3Z4",
+   "Y2Z3",
+   "Y1Z2",
+   "Y0Z1",
+   "Y5",
+   "Y4",
+   "Y3",
+   "Y2",
+   "Y1",
+   "Y0",
+   "Z3Y4Z5",
+   "Z0Y1Z2",
+   "Z2Y3",
+   "Z2Y3Z4",
+   "Z1Y2Z3",
+   "Z0Y1",
+   "Y4Z5",
+   "Z3Y4",
+   "Z1Y2"
+  ]
+ },
+ {
+  "model": "tfim+longitudinal",
+  "n": 6,
+  "orientation": "hadamard",
+  "max_grade": 11,
+  "verdict": "max grade 11: bivector pool predicted INCOMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "1": 1,
+    "2": 6,
+    "3": 1,
+    "4": 5,
+    "5": 1,
+    "7": 1,
+    "9": 1,
+    "11": 1
+   },
+   "hadamard": {
+    "1": 1,
+    "2": 11,
+    "3": 1,
+    "5": 1,
+    "7": 1,
+    "9": 1,
+    "11": 1
+   },
+   "xy": {
+    "1": 1,
+    "2": 6,
+    "3": 1,
+    "4": 5,
+    "5": 1,
+    "7": 1,
+    "9": 1,
+    "11": 1
+   },
+   "yz": {
+    "1": 2,
+    "2": 5,
+    "3": 2,
+    "5": 2,
+    "7": 2,
+    "9": 2,
+    "11": 2
+   }
+  },
+  "pool": "local3",
+  "pool_size": 78,
+  "ops": 20,
+  "reference_gradient_max": 0.999999999999999,
+  "rel_error": 9.636800547014191e-06,
+  "fidelity": 0.9999877211075059,
+  "energy": -9.45846131033184,
+  "E0": -9.458552460515365,
+  "stopped": "max_ops",
+  "labels": [
+   "ZYX[3:6]",
+   "XYZ[3:6]",
+   "XYZ[1:4]",
+   "XYZ[0:3]",
+   "YZ[0:2]",
+   "XYX[3:6]",
+   "XXY[0:3]",
+   "Y[4:5]",
+   "ZY[1:3]",
+   "ZY[0:2]",
+   "ZXY[3:6]",
+   "YX[2:4]",
+   "ZXY[0:3]",
+   "XZY[3:6]",
+   "XXY[2:5]",
+   "YYY[1:4]",
+   "YXZ[3:6]",
+   "YZX[1:4]",
+   "YZX[2:5]",
+   "ZXY[1:4]"
+  ]
+ },
+ {
+  "model": "tfim+longitudinal",
+  "n": 6,
+  "orientation": "hadamard",
+  "max_grade": 11,
+  "verdict": "max grade 11: bivector pool predicted INCOMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "1": 1,
+    "2": 6,
+    "3": 1,
+    "4": 5,
+    "5": 1,
+    "7": 1,
+    "9": 1,
+    "11": 1
+   },
+   "hadamard": {
+    "1": 1,
+    "2": 11,
+    "3": 1,
+    "5": 1,
+    "7": 1,
+    "9": 1,
+    "11": 1
+   },
+   "xy": {
+    "1": 1,
+    "2": 6,
+    "3": 1,
+    "4": 5,
+    "5": 1,
+    "7": 1,
+    "9": 1,
+    "11": 1
+   },
+   "yz": {
+    "1": 2,
+    "2": 5,
+    "3": 2,
+    "5": 2,
+    "7": 2,
+    "9": 2,
+    "11": 2
+   }
+  },
+  "pool": "bivector[hadamard]",
+  "pool_size": 30,
+  "ops": 16,
+  "reference_gradient_max": 0.999999999999999,
+  "rel_error": 0.2286103142085654,
+  "fidelity": 0.4408611142687733,
+  "energy": -7.296229810558748,
+  "E0": -9.458552460515365,
+  "stopped": "gradient below eps",
+  "labels": [
+   "IIIIYZ",
+   "IIIYZI",
+   "IIYZII",
+   "IYZIII",
+   "YZIIII",
+   "YXZIII",
+   "IIIZXY",
+   "IZXYII",
+   "IYXXZI",
+   "YXXXZI",
+   "IIYXZI",
+   "YXXZII",
+   "IIZXXY",
+   "IZXXXY",
+   "YXXXXZ",
+   "IIZYII"
+  ]
+ },
+ {
+  "model": "xy",
+  "n": 4,
+  "orientation": "identity",
+  "max_grade": 2,
+  "verdict": "grade 2: bivector pool predicted COMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "2": 6
+   },
+   "hadamard": {
+    "2": 3,
+    "4": 3
+   },
+   "xy": {
+    "2": 6
+   },
+   "yz": {
+    "2": 3,
+    "4": 3
+   }
+  },
+  "pool": "compact",
+  "pool_size": 12,
+  "ops": 0,
+  "reference_gradient_max": 0.0,
+  "rel_error": 1.0,
+  "fidelity": 0.24999999999999983,
+  "energy": 0.0,
+  "E0": -4.47213595499958,
+  "stopped": "gradient below eps",
+  "labels": []
+ },
+ {
+  "model": "xy",
+  "n": 4,
+  "orientation": "identity",
+  "max_grade": 2,
+  "verdict": "grade 2: bivector pool predicted COMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "2": 6
+   },
+   "hadamard": {
+    "2": 3,
+    "4": 3
+   },
+   "xy": {
+    "2": 6
+   },
+   "yz": {
+    "2": 3,
+    "4": 3
+   }
+  },
+  "pool": "local3",
+  "pool_size": 42,
+  "ops": 4,
+  "reference_gradient_max": 2.0,
+  "rel_error": 0.0,
+  "fidelity": 0.9999999999999998,
+  "energy": -4.47213595499958,
+  "E0": -4.47213595499958,
+  "stopped": "gradient below eps",
+  "labels": [
+   "ZYX[1:4]",
+   "YX[0:2]",
+   "YZX[1:4]",
+   "XZY[1:4]"
+  ]
+ },
+ {
+  "model": "xy",
+  "n": 4,
+  "orientation": "identity",
+  "max_grade": 2,
+  "verdict": "grade 2: bivector pool predicted COMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "2": 6
+   },
+   "hadamard": {
+    "2": 3,
+    "4": 3
+   },
+   "xy": {
+    "2": 6
+   },
+   "yz": {
+    "2": 3,
+    "4": 3
+   }
+  },
+  "pool": "bivector[identity]",
+  "pool_size": 12,
+  "ops": 4,
+  "reference_gradient_max": 2.0,
+  "rel_error": 0.0,
+  "fidelity": 0.9999999999999998,
+  "energy": -4.47213595499958,
+  "E0": -4.47213595499958,
+  "stopped": "gradient below eps",
+  "labels": [
+   "IIXY",
+   "XYII",
+   "IXZY",
+   "IYZX"
+  ]
+ },
+ {
+  "model": "xy",
+  "n": 5,
+  "orientation": "identity",
+  "max_grade": 2,
+  "verdict": "grade 2: bivector pool predicted COMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "2": 8
+   },
+   "hadamard": {
+    "2": 4,
+    "4": 4
+   },
+   "xy": {
+    "2": 8
+   },
+   "yz": {
+    "2": 4,
+    "4": 4
+   }
+  },
+  "pool": "compact",
+  "pool_size": 16,
+  "ops": 0,
+  "reference_gradient_max": 0.0,
+  "rel_error": 1.0,
+  "fidelity": 0.25000000000000033,
+  "energy": 0.0,
+  "E0": -5.4641016151377535,
+  "stopped": "gradient below eps",
+  "labels": []
+ },
+ {
+  "model": "xy",
+  "n": 5,
+  "orientation": "identity",
+  "max_grade": 2,
+  "verdict": "grade 2: bivector pool predicted COMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "2": 8
+   },
+   "hadamard": {
+    "2": 4,
+    "4": 4
+   },
+   "xy": {
+    "2": 8
+   },
+   "yz": {
+    "2": 4,
+    "4": 4
+   }
+  },
+  "pool": "local3",
+  "pool_size": 60,
+  "ops": 15,
+  "reference_gradient_max": 2.0,
+  "rel_error": 1.625479323516815e-16,
+  "fidelity": 1.0000000000000002,
+  "energy": -5.464101615137754,
+  "E0": -5.4641016151377535,
+  "stopped": "gradient below eps",
+  "labels": [
+   "ZYX[2:5]",
+   "ZYX[0:3]",
+   "YZX[2:5]",
+   "YX[0:2]",
+   "XZY[2:5]",
+   "ZXY[0:3]",
+   "XZY[1:4]",
+   "ZYX[1:4]",
+   "YX[1:3]",
+   "ZXY[1:4]",
+   "XYZ[0:3]",
+   "YXZ[1:4]",
+   "YZX[1:4]",
+   "XYZ[1:4]",
+   "YX[3:5]"
+  ]
+ },
+ {
+  "model": "xy",
+  "n": 5,
+  "orientation": "identity",
+  "max_grade": 2,
+  "verdict": "grade 2: bivector pool predicted COMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "2": 8
+   },
+   "hadamard": {
+    "2": 4,
+    "4": 4
+   },
+   "xy": {
+    "2": 8
+   },
+   "yz": {
+    "2": 4,
+    "4": 4
+   }
+  },
+  "pool": "bivector[identity]",
+  "pool_size": 20,
+  "ops": 8,
+  "reference_gradient_max": 2.0,
+  "rel_error": 1.625479323516815e-16,
+  "fidelity": 1.0000000000000004,
+  "energy": -5.464101615137754,
+  "E0": -5.4641016151377535,
+  "stopped": "gradient below eps",
+  "labels": [
+   "IIIXY",
+   "IXYII",
+   "IIXZY",
+   "XYIII",
+   "IIYZX",
+   "YZXII",
+   "XZZZY",
+   "YZZZX"
+  ]
+ },
+ {
+  "model": "xy",
+  "n": 6,
+  "orientation": "identity",
+  "max_grade": 2,
+  "verdict": "grade 2: bivector pool predicted COMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "2": 10
+   },
+   "hadamard": {
+    "2": 5,
+    "4": 5
+   },
+   "xy": {
+    "2": 10
+   },
+   "yz": {
+    "2": 5,
+    "4": 5
+   }
+  },
+  "pool": "compact",
+  "pool_size": 20,
+  "ops": 0,
+  "reference_gradient_max": 0.0,
+  "rel_error": 1.0,
+  "fidelity": 0.12500000000000006,
+  "energy": 0.0,
+  "E0": -6.987918414869869,
+  "stopped": "gradient below eps",
+  "labels": []
+ },
+ {
+  "model": "xy",
+  "n": 6,
+  "orientation": "identity",
+  "max_grade": 2,
+  "verdict": "grade 2: bivector pool predicted COMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "2": 10
+   },
+   "hadamard": {
+    "2": 5,
+    "4": 5
+   },
+   "xy": {
+    "2": 10
+   },
+   "yz": {
+    "2": 5,
+    "4": 5
+   }
+  },
+  "pool": "local3",
+  "pool_size": 78,
+  "ops": 9,
+  "reference_gradient_max": 2.0,
+  "rel_error": 1.2710200190805536e-16,
+  "fidelity": 1.0000000000000009,
+  "energy": -6.987918414869868,
+  "E0": -6.987918414869869,
+  "stopped": "gradient below eps",
+  "labels": [
+   "ZYX[3:6]",
+   "ZYX[1:4]",
+   "YX[0:2]",
+   "YZX[3:6]",
+   "XZY[3:6]",
+   "ZYX[0:3]",
+   "XZY[0:3]",
+   "XZY[1:4]",
+   "YZX[1:4]"
+  ]
+ },
+ {
+  "model": "xy",
+  "n": 6,
+  "orientation": "identity",
+  "max_grade": 2,
+  "verdict": "grade 2: bivector pool predicted COMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "2": 10
+   },
+   "hadamard": {
+    "2": 5,
+    "4": 5
+   },
+   "xy": {
+    "2": 10
+   },
+   "yz": {
+    "2": 5,
+    "4": 5
+   }
+  },
+  "pool": "bivector[identity]",
+  "pool_size": 30,
+  "ops": 9,
+  "reference_gradient_max": 2.0,
+  "rel_error": 1.2710200190805536e-16,
+  "fidelity": 1.000000000000001,
+  "energy": -6.987918414869868,
+  "E0": -6.987918414869869,
+  "stopped": "gradient below eps",
+  "labels": [
+   "IIIIXY",
+   "IIXYII",
+   "XYIIII",
+   "IIIXZY",
+   "IIIYZX",
+   "XZYIII",
+   "YZXIII",
+   "YZZZXI",
+   "IYZZZX"
+  ]
+ },
+ {
+  "model": "heisenberg",
+  "n": 4,
+  "orientation": "identity",
+  "max_grade": 4,
+  "verdict": "max grade 4: bivector pool predicted INCOMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "2": 6,
+    "4": 3
+   },
+   "hadamard": {
+    "2": 6,
+    "4": 3
+   },
+   "xy": {
+    "2": 6,
+    "4": 3
+   },
+   "yz": {
+    "2": 6,
+    "4": 3
+   }
+  },
+  "pool": "compact",
+  "pool_size": 12,
+  "ops": 0,
+  "reference_gradient_max": 0.0,
+  "rel_error": 0.5358983848622455,
+  "fidelity": 0.3110042339640729,
+  "energy": -3.0,
+  "E0": -6.464101615137755,
+  "stopped": "gradient below eps",
+  "labels": []
+ },
+ {
+  "model": "heisenberg",
+  "n": 4,
+  "orientation": "identity",
+  "max_grade": 4,
+  "verdict": "max grade 4: bivector pool predicted INCOMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "2": 6,
+    "4": 3
+   },
+   "hadamard": {
+    "2": 6,
+    "4": 3
+   },
+   "xy": {
+    "2": 6,
+    "4": 3
+   },
+   "yz": {
+    "2": 6,
+    "4": 3
+   }
+  },
+  "pool": "local3",
+  "pool_size": 42,
+  "ops": 5,
+  "reference_gradient_max": 2.0,
+  "rel_error": 2.7480335940888437e-16,
+  "fidelity": 0.9999999999999993,
+  "energy": -6.4641016151377535,
+  "E0": -6.464101615137755,
+  "stopped": "gradient below eps",
+  "labels": [
+   "ZYX[1:4]",
+   "YX[0:2]",
+   "ZXY[1:4]",
+   "YXZ[1:4]",
+   "YZX[0:3]"
+  ]
+ },
+ {
+  "model": "heisenberg",
+  "n": 4,
+  "orientation": "identity",
+  "max_grade": 4,
+  "verdict": "max grade 4: bivector pool predicted INCOMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "2": 6,
+    "4": 3
+   },
+   "hadamard": {
+    "2": 6,
+    "4": 3
+   },
+   "xy": {
+    "2": 6,
+    "4": 3
+   },
+   "yz": {
+    "2": 6,
+    "4": 3
+   }
+  },
+  "pool": "bivector[identity]",
+  "pool_size": 12,
+  "ops": 5,
+  "reference_gradient_max": 2.0,
+  "rel_error": 0.021166972374931748,
+  "fidelity": 0.9846423644365325,
+  "energy": -6.327276154821383,
+  "E0": -6.464101615137755,
+  "stopped": "gradient below eps",
+  "labels": [
+   "IIXY",
+   "XYII",
+   "IXZY",
+   "IYZX",
+   "IIYX"
+  ]
+ },
+ {
+  "model": "heisenberg",
+  "n": 5,
+  "orientation": "identity",
+  "max_grade": 4,
+  "verdict": "max grade 4: bivector pool predicted INCOMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "2": 8,
+    "4": 4
+   },
+   "hadamard": {
+    "2": 8,
+    "4": 4
+   },
+   "xy": {
+    "2": 8,
+    "4": 4
+   },
+   "yz": {
+    "2": 8,
+    "4": 4
+   }
+  },
+  "pool": "compact",
+  "pool_size": 16,
+  "ops": 0,
+  "reference_gradient_max": 0.0,
+  "rel_error": 0.4812971987953406,
+  "fidelity": 0.44283319926837256,
+  "energy": -4.0,
+  "E0": -7.711545013271984,
+  "stopped": "gradient below eps",
+  "labels": []
+ },
+ {
+  "model": "heisenberg",
+  "n": 5,
+  "orientation": "identity",
+  "max_grade": 4,
+  "verdict": "max grade 4: bivector pool predicted INCOMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "2": 8,
+    "4": 4
+   },
+   "hadamard": {
+    "2": 8,
+    "4": 4
+   },
+   "xy": {
+    "2": 8,
+    "4": 4
+   },
+   "yz": {
+    "2": 8,
+    "4": 4
+   }
+  },
+  "pool": "local3",
+  "pool_size": 60,
+  "ops": 16,
+  "reference_gradient_max": 2.0,
+  "rel_error": 2.0731528542059216e-15,
+  "fidelity": 0.9999999999999996,
+  "energy": -7.711545013271968,
+  "E0": -7.711545013271984,
+  "stopped": "gradient below eps",
+  "labels": [
+   "ZYX[2:5]",
+   "ZYX[0:3]",
+   "YXZ[0:3]",
+   "YXZ[2:5]",
+   "YZX[0:3]",
+   "XZY[2:5]",
+   "ZYX[1:4]",
+   "XYZ[1:4]",
+   "YX[1:3]",
+   "YZX[1:4]",
+   "YXZ[1:4]",
+   "XZY[1:4]",
+   "ZXY[1:4]",
+   "YZX[2:5]",
+   "XY[1:3]",
+   "XZY[0:3]"
+  ]
+ },
+ {
+  "model": "heisenberg",
+  "n": 5,
+  "orientation": "identity",
+  "max_grade": 4,
+  "verdict": "max grade 4: bivector pool predicted INCOMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "2": 8,
+    "4": 4
+   },
+   "hadamard": {
+    "2": 8,
+    "4": 4
+   },
+   "xy": {
+    "2": 8,
+    "4": 4
+   },
+   "yz": {
+    "2": 8,
+    "4": 4
+   }
+  },
+  "pool": "bivector[identity]",
+  "pool_size": 20,
+  "ops": 10,
+  "reference_gradient_max": 2.0,
+  "rel_error": 0.009695134911049426,
+  "fidelity": 0.9906125217530679,
+  "energy": -7.636780543995681,
+  "E0": -7.711545013271984,
+  "stopped": "gradient below eps",
+  "labels": [
+   "IIIXY",
+   "IXYII",
+   "XYIII",
+   "IIXYI",
+   "IIYXI",
+   "YZXII",
+   "IYZZX",
+   "YZZZX",
+   "IYZXI",
+   "YZZXI"
+  ]
+ },
+ {
+  "model": "heisenberg",
+  "n": 6,
+  "orientation": "identity",
+  "max_grade": 4,
+  "verdict": "max grade 4: bivector pool predicted INCOMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "2": 10,
+    "4": 5
+   },
+   "hadamard": {
+    "2": 10,
+    "4": 5
+   },
+   "xy": {
+    "2": 10,
+    "4": 5
+   },
+   "yz": {
+    "2": 10,
+    "4": 5
+   }
+  },
+  "pool": "compact",
+  "pool_size": 20,
+  "ops": 0,
+  "reference_gradient_max": 0.0,
+  "rel_error": 0.49871211802017523,
+  "fidelity": 0.20195574639597944,
+  "energy": -5.0,
+  "E0": -9.974308535551701,
+  "stopped": "gradient below eps",
+  "labels": []
+ },
+ {
+  "model": "heisenberg",
+  "n": 6,
+  "orientation": "identity",
+  "max_grade": 4,
+  "verdict": "max grade 4: bivector pool predicted INCOMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "2": 10,
+    "4": 5
+   },
+   "hadamard": {
+    "2": 10,
+    "4": 5
+   },
+   "xy": {
+    "2": 10,
+    "4": 5
+   },
+   "yz": {
+    "2": 10,
+    "4": 5
+   }
+  },
+  "pool": "local3",
+  "pool_size": 78,
+  "ops": 20,
+  "reference_gradient_max": 2.0,
+  "rel_error": 4.36351259671e-07,
+  "fidelity": 0.999999522007641,
+  "energy": -9.974304183249608,
+  "E0": -9.974308535551701,
+  "stopped": "max_ops",
+  "labels": [
+   "ZYX[3:6]",
+   "ZYX[1:4]",
+   "YX[0:2]",
+   "ZXY[3:6]",
+   "YXZ[3:6]",
+   "XYZ[3:6]",
+   "ZYX[0:3]",
+   "XZY[0:3]",
+   "YXZ[0:3]",
+   "XZY[1:4]",
+   "YZX[1:4]",
+   "ZXY[2:5]",
+   "ZXY[1:4]",
+   "ZYX[2:5]",
+   "XYZ[2:5]",
+   "XZY[2:5]",
+   "YXZ[1:4]",
+   "YZX[2:5]",
+   "XYZ[0:3]",
+   "ZXY[0:3]"
+  ]
+ },
+ {
+  "model": "heisenberg",
+  "n": 6,
+  "orientation": "identity",
+  "max_grade": 4,
+  "verdict": "max grade 4: bivector pool predicted INCOMPLETE",
+  "grade_profiles": {
+   "identity": {
+    "2": 10,
+    "4": 5
+   },
+   "hadamard": {
+    "2": 10,
+    "4": 5
+   },
+   "xy": {
+    "2": 10,
+    "4": 5
+   },
+   "yz": {
+    "2": 10,
+    "4": 5
+   }
+  },
+  "pool": "bivector[identity]",
+  "pool_size": 30,
+  "ops": 9,
+  "reference_gradient_max": 2.0,
+  "rel_error": 0.02914521848761945,
+  "fidelity": 0.9647876593306222,
+  "energy": -9.68360513402012,
+  "E0": -9.974308535551701,
+  "stopped": "gradient below eps",
+  "labels": [
+   "IIIIXY",
+   "IIXYII",
+   "XYIIII",
+   "IIIXZY",
+   "IIIYZX",
+   "XZYIII",
+   "YZXIII",
+   "IYZZZX",
+   "YZZZXI"
+  ]
+ },
+ {
+  "model": "tfim",
+  "n": 4,
+  "driver": "paper adapt_vqe",
+  "pool": "compact",
+  "pool_size": 12,
+  "ops": 6,
+  "rel_error": 1.1198418871171062e-15,
+  "fidelity": 0.9999999999999997,
+  "energy": -4.75877048314363,
+  "E0": -4.7587704831436355,
+  "stopped": "exact gradient below eps",
+  "labels": [
+   "Y0Z1",
+   "Z1Y2",
+   "Z2Y3",
+   "Y2Z3",
+   "Z0Y1",
+   "Y1Z2"
+  ]
+ },
+ {
+  "model": "tfim",
+  "n": 4,
+  "driver": "paper adapt_vqe",
+  "pool": "local3",
+  "pool_size": 42,
+  "ops": 9,
+  "rel_error": 9.332015725975884e-16,
+  "fidelity": 0.9999999999999998,
+  "energy": -4.758770483143631,
+  "E0": -4.7587704831436355,
+  "stopped": "exact gradient below eps",
+  "labels": [
+   "YZ[0:2]",
+   "ZY[1:3]",
+   "ZY[2:4]",
+   "ZXY[1:4]",
+   "YXZ[0:3]",
+   "ZXY[0:3]",
+   "XYZ[0:3]",
+   "YZX[0:3]",
+   "ZYX[0:3]"
+  ]
+ },
+ {
+  "model": "tfim",
+  "n": 4,
+  "driver": "paper adapt_vqe",
+  "pool": "bivector[hadamard]",
+  "pool_size": 12,
+  "ops": 6,
+  "rel_error": 9.332015725975884e-16,
+  "fidelity": 0.9999999999999998,
+  "energy": -4.758770483143631,
+  "E0": -4.7587704831436355,
+  "stopped": "exact gradient below eps",
+  "labels": [
+   "ZYII",
+   "IZYI",
+   "IIZY",
+   "IZXY",
+   "YXZI",
+   "YXXZ"
+  ]
+ },
+ {
+  "model": "tfim",
+  "n": 5,
+  "driver": "paper adapt_vqe",
+  "pool": "compact",
+  "pool_size": 16,
+  "ops": 8,
+  "rel_error": 7.613119154144902e-05,
+  "fidelity": 0.9999055206182954,
+  "energy": -6.0262153654456645,
+  "E0": -6.026674183332274,
+  "stopped": "exact gradient below eps",
+  "labels": [
+   "Y0Z1",
+   "Z1Y2",
+   "Z2Y3",
+   "Z3Y4",
+   "Y2Z3",
+   "Y3Z4",
+   "Z0Y1",
+   "Y1Z2"
+  ]
+ },
+ {
+  "model": "tfim",
+  "n": 5,
+  "driver": "paper adapt_vqe",
+  "pool": "local3",
+  "pool_size": 60,
+  "ops": 12,
+  "rel_error": 1.4737455397149624e-15,
+  "fidelity": 1.0000000000000002,
+  "energy": -6.026674183332265,
+  "E0": -6.026674183332274,
+  "stopped": "exact gradient below eps",
+  "labels": [
+   "YZ[0:2]",
+   "ZY[1:3]",
+   "ZY[2:4]",
+   "ZY[3:5]",
+   "YXZ[0:3]",
+   "YZX[2:5]",
+   "XZY[2:5]",
+   "ZXY[1:4]",
+   "ZXY[0:3]",
+   "ZXY[2:5]",
+   "ZY[0:2]",
+   "XZY[1:4]"
+  ]
+ },
+ {
+  "model": "tfim",
+  "n": 5,
+  "driver": "paper adapt_vqe",
+  "pool": "bivector[hadamard]",
+  "pool_size": 20,
+  "ops": 10,
+  "rel_error": 1.3263709857434662e-15,
+  "fidelity": 1.0000000000000004,
+  "energy": -6.026674183332266,
+  "E0": -6.026674183332274,
+  "stopped": "exact gradient below eps",
+  "labels": [
+   "ZYIII",
+   "IZYII",
+   "IIZYI",
+   "IIIZY",
+   "YXZII",
+   "IIZXY",
+   "IZXYI",
+   "IZXXY",
+   "YXXZI",
+   "YXXXZ"
+  ]
+ },
+ {
+  "model": "tfim",
+  "n": 6,
+  "driver": "paper adapt_vqe",
+  "pool": "compact",
+  "pool_size": 20,
+  "ops": 10,
+  "rel_error": 0.0006408938061696213,
+  "fidelity": 0.9985434055231491,
+  "energy": -7.291553702064785,
+  "E0": -7.296229810558763,
+  "stopped": "exact gradient below eps",
+  "labels": [
+   "Y0Z1",
+   "Z1Y2",
+   "Z2Y3",
+   "Z3Y4",
+   "Z4Y5",
+   "Y3Z4",
+   "Y4Z5",
+   "Y2Z3",
+   "Z0Y1",
+   "Y1Z2"
+  ]
+ },
+ {
+  "model": "tfim",
+  "n": 6,
+  "driver": "paper adapt_vqe",
+  "pool": "local3",
+  "pool_size": 78,
+  "ops": 20,
+  "rel_error": 3.881503105719837e-06,
+  "fidelity": 0.9999961948957128,
+  "energy": -7.296201490220093,
+  "E0": -7.296229810558763,
+  "stopped": "operator budget reached",
+  "labels": [
+   "YZ[0:2]",
+   "ZY[1:3]",
+   "ZY[2:4]",
+   "ZY[3:5]",
+   "ZY[4:6]",
+   "ZXY[3:6]",
+   "YXZ[0:3]",
+   "YZX[2:5]",
+   "XZY[1:4]",
+   "YZ[3:5]",
+   "YXZ[1:4]",
+   "ZXY[0:3]",
+   "ZXY[1:4]",
+   "YXZ[3:6]",
+   "YZ[2:4]",
+   "YXZ[2:5]",
+   "XYZ[1:4]",
+   "ZYX[2:5]",
+   "XZY[0:3]",
+   "YZX[1:4]"
+  ]
+ },
+ {
+  "model": "tfim",
+  "n": 6,
+  "driver": "paper adapt_vqe",
+  "pool": "bivector[hadamard]",
+  "pool_size": 30,
+  "ops": 15,
+  "rel_error": 2.069429489878665e-15,
+  "fidelity": 0.9999999999999994,
+  "energy": -7.2962298105587475,
+  "E0": -7.296229810558763,
+  "stopped": "exact gradient below eps",
+  "labels": [
+   "ZYIIII",
+   "IZYIII",
+   "IIZYII",
+   "IIIZYI",
+   "IIIIZY",
+   "IIIZXY",
+   "YXZIII",
+   "IZXYII",
+   "IYXXZI",
+   "YXXXZI",
+   "IIYXZI",
+   "YXXZII",
+   "IIZXXY",
+   "IZXXXY",
+   "YXXXXZ"
+  ]
+ }
+]
