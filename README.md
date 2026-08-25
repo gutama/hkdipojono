@@ -31,6 +31,8 @@ asymptotic speedup over matrix methods.
 - `supplemental_material.tex` and `.pdf` — verification matrix, exact
   parameters and sequences, and distribution summaries.
 - `ga_qc_operator_improved.py` — sparse Pauli-word/Clifford algebra kernel.
+- `msta_bridge.py` — exact dictionary from the kernel to the real
+  multiparticle spacetime algebra `Cl(n, 3n)`.
 - `vqe_tfim_rotor_better.py` — HVA VQE and analytic shared-parameter
   gradients.
 - `adapt_vqe_noisy_better_v2.py` — exact and finite-shot ADAPT selection.
@@ -110,3 +112,44 @@ The packaging script creates `arxiv_submission.tar.gz`, includes only the
 source files needed by arXiv, and verifies both documents from a clean
 extraction. Submission metadata and the final upload checklist are recorded in
 `ARXIV_SUBMISSION.md`.
+
+## Multiparticle spacetime algebra
+
+`msta_bridge.py` provides an exact, verified dictionary between the
+complexified kernel and the *real* multiparticle spacetime algebra
+`Cl(n, 3n)` of Doran, Lasenby, and Gull. It constructs the configuration-space
+generators, the relative bivectors, the correlator idempotent
+`E = ∏ ½(1 − J⁰Jᵃ)`, and the shared imaginary `J = EJ⁰` with `J² = −E`, so the
+unit imaginary of the Pauli-word kernel becomes a geometric object rather than
+a formal scalar.
+
+Each Pauli word maps to a pair of versors acting by simultaneous left and
+right multiplication on the correlated spinor ideal,
+
+```
+Ŵψ = L_W ψ R_W,   L_W = ∏ σᵃ_{k_a},   R_W = ∏ σᵃ_3   (occupied sites only)
+```
+
+with a complex coefficient `x + iy` becoming `x + yJ`. Because `R_W` depends
+only on the *support* of the word, the existing sparse Pauli-word storage is
+already an MSTA representation under this reading; no new data structure is
+needed.
+
+```bash
+python msta_bridge.py              # n ≤ 3
+python msta_bridge.py --max-n 4    # adds n = 4, roughly half a minute
+```
+
+The suite verifies the Clifford relations, the correlator identities, the
+dimension of the ideal, the action of every one of the `4^n` Pauli words
+against dense matrices, gates, rotors, the Born rule, the density multivector,
+the critical TFIM ground-state energy, and CHSH.
+
+Two structural results are worth noting. Single-qubit rotations reduce to
+one-sided multiplication by a genuine bivector rotor
+`exp(−θ iʲσʲ_k / 2)`, which removes the Pauli-rotation/Spin-rotor mismatch of
+the complexified formulation. Entangling gates provably cannot: left
+multiplication carries only `2^{n+1}` real parameters against `4^n` for
+`U(2^n)`, so a gate is a versor *pair*, not a single multivector. The
+"one algebra element per object" uniformity that `Cl(2n, C)` gives to channels
+and Kraus sets is therefore not inherited.
